@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#176b3a" />
+  <meta name="description" content="Baba Departmental Store — groceries, snacks, personal care, stationery and everyday essentials." />
+  <title>Baba Departmental Store | Everyday Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement"><i class="ri-store-2-line"></i> Your neighbourhood store for everyday needs <span>•</span> Friendly local service</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Baba Departmental Store home">
+      <span class="brand-mark"><i class="ri-shopping-basket-2-fill"></i></span>
+      <span class="brand-copy"><strong>Baba</strong><small>DEPARTMENTAL STORE</small></span>
+    </a>
+
+    <form class="search" id="searchForm" role="search">
+      <i class="ri-search-line"></i>
+      <input id="searchInput" type="search" placeholder="Search rice, snacks, shampoo and more..." aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="header-actions">
+      <button class="header-action" id="cartOpen" aria-label="Open cart">
+        <span class="action-icon"><i class="ri-shopping-cart-2-line"></i><b class="cart-count" id="cartCount">0</b></span>
+        <span>Cart</span>
+      </button>
+      <button class="header-action" id="notificationsOpen" aria-label="Open notifications">
+        <span class="action-icon"><i class="ri-notification-3-line"></i></span><span>Notifications</span>
+      </button>
+      <button class="header-action" id="contactOpen" aria-label="Contact store">
+        <span class="action-icon"><i class="ri-phone-line"></i></span><span>Let's Talk</span>
+      </button>
+      <button class="header-action" id="accountOpen" aria-label="Open account">
+        <span class="action-icon"><i class="ri-user-3-line"></i></span><span>Account</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="category-nav" aria-label="Product categories">
+    <button class="category-menu" id="allCategories"><i class="ri-menu-2-line"></i> All Categories</button>
+    <div class="category-links" id="categoryLinks">
+      <button class="category-link active" data-category="All">All Products</button>
+      <button class="category-link" data-category="Groceries">Kirana & Groceries</button>
+      <button class="category-link" data-category="Snacks">Snacks & Biscuits</button>
+      <button class="category-link" data-category="Dairy & Drinks">Dairy & Drinks</button>
+      <button class="category-link" data-category="Personal Care">Personal Care</button>
+      <button class="category-link" data-category="Puja">Puja Essentials</button>
+      <button class="category-link" data-category="Stationery">Stationery</button>
+      <button class="category-link" data-category="Household">Household</button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR LOCAL EVERYDAY STORE</div>
+        <h1>Your One-Stop Shop for <em>Everyday Essentials.</em></h1>
+        <p>Find groceries, household items, personal care products, and more—all in one convenient place.</p>
+        <div class="hero-buttons">
+          <a href="#products" class="btn btn-primary">Explore Products <i class="ri-arrow-right-line"></i></a>
+          <button class="btn btn-light" id="heroContact"><i class="ri-phone-line"></i> Contact Our Store</button>
+        </div>
+        <div class="hero-trust">
+          <span><i class="ri-checkbox-circle-fill"></i> Daily-use essentials</span>
+          <span><i class="ri-checkbox-circle-fill"></i> Loose & packaged items</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1100&q=85" alt="Fresh produce and grocery items in a store">
+        </div>
+        <div class="floating-note note-top"><span class="note-icon"><i class="ri-leaf-line"></i></span><span><b>Everyday essentials</b><small>All in one place</small></span></div>
+        <div class="floating-note note-bottom"><span class="note-icon orange"><i class="ri-shopping-bag-3-line"></i></span><span><b>Your neighbourhood store</b><small>Here for your daily needs</small></span></div>
+        <div class="hero-decoration"></div>
+      </div>
+    </section>
+
+    <section class="quick-benefits">
+      <div><span class="benefit-icon"><i class="ri-shopping-basket-line"></i></span><span><b>Everyday essentials</b><small>For your home & family</small></span></div>
+      <div><span class="benefit-icon"><i class="ri-scales-3-line"></i></span><span><b>Loose & packaged</b><small>Options for your needs</small></span></div>
+      <div><span class="benefit-icon"><i class="ri-map-pin-line"></i></span><span><b>Local convenience</b><small>Your neighbourhood shop</small></span></div>
+      <div><span class="benefit-icon"><i class="ri-heart-3-line"></i></span><span><b>Personal assistance</b><small>Friendly store service</small></span></div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><span class="section-kicker">BROWSE THE STORE</span><h2>Shop by category</h2><p>Find what you need, without the extra searching.</p></div>
+        <button class="text-link" id="browseAll">View all products <i class="ri-arrow-right-line"></i></button>
+      </div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Groceries"><img src="https://images.unsplash.com/photo-1579113800032-c38bd7635818?auto=format&fit=crop&w=600&q=80" alt="Rice, pulses and grocery ingredients"><span class="category-card-copy"><b>Kirana & Groceries</b><small>Rice, dal, atta, sugar & more</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Snacks"><img src="https://images.unsplash.com/photo-1621939514649-280e2aa2f9a0?auto=format&fit=crop&w=600&q=80" alt="Packaged snacks"><span class="category-card-copy"><b>Snacks & Biscuits</b><small>Chips, namkeen, biscuits</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Dairy & Drinks"><img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=600&q=80" alt="Milk and dairy products"><span class="category-card-copy"><b>Dairy & Drinks</b><small>Milk, lassi, chhach & drinks</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Personal Care"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80" alt="Personal care products"><span class="category-card-copy"><b>Personal Care</b><small>Soap, shampoo, hair oil</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Puja"><img src="https://images.unsplash.com/photo-1606293926075-69a00db905a6?auto=format&fit=crop&w=600&q=80" alt="Traditional diya and puja essentials"><span class="category-card-copy"><b>Puja Essentials</b><small>Agarbatti, batti, roli & more</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Stationery"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=80" alt="Stationery supplies" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=600&q=80'"><span class="category-card-copy"><b>Stationery</b><small>Pens, notebooks & supplies</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Household"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=600&q=80" alt="Household cleaning products"><span class="category-card-copy"><b>Household Essentials</b><small>Cleaning & daily-use items</small></span><i class="ri-arrow-right-up-line"></i></button>
+        <button class="category-card" data-category="Sewing"><img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=600&q=80" alt="Sewing and craft supplies"><span class="category-card-copy"><b>Sewing & Embroidery</b><small>Thread, needles & accessories</small></span><i class="ri-arrow-right-up-line"></i></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading product-heading">
+        <div><span class="section-kicker">CUSTOMER FAVOURITES</span><h2>Popular everyday essentials</h2><p>A few everyday picks to get your shopping started.</p></div>
+        <div class="product-tools">
+          <label class="sort-label" for="sortSelect">Sort by</label>
+          <select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: Low to high</option><option value="high">Price: High to low</option><option value="name">Name: A to Z</option></select>
+        </div>
+      </div>
+      <div class="active-filter-row"><span id="resultCount">Showing products</span><button id="clearSearch" class="clear-filter hidden">Clear search <i class="ri-close-line"></i></button></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><i class="ri-search-line"></i><h3>No products found</h3><p>Try a different name or choose another category.</p><button class="btn btn-primary" id="resetProducts">Show all products</button></div>
+      <p class="demo-note"><i class="ri-information-line"></i> Sample catalogue for website preview. Prices and availability must be confirmed by the store owner before publishing.</p>
+    </section>
+
+    <section class="store-banner">
+      <div class="banner-icon"><i class="ri-store-3-line"></i></div>
+      <div><span class="section-kicker">A LITTLE BIT OF EVERYTHING</span><h2>Daily essentials, close to home.</h2><p>From your kitchen staples to small everyday needs, Baba Departmental Store is here to make local shopping simple.</p></div>
+      <button class="btn btn-white" id="bannerContact">Talk to the store <i class="ri-arrow-right-line"></i></button>
+    </section>
+
+    <section class="section why-section">
+      <div class="section-heading"><div><span class="section-kicker">WHY SHOP LOCAL?</span><h2>Your neighbourhood store</h2><p>Convenient everyday shopping with a personal touch.</p></div></div>
+      <div class="why-grid">
+        <article><i class="ri-home-4-line"></i><h3>Many needs, one stop</h3><p>Browse groceries, snacks, personal care, stationery, puja supplies and more.</p></article>
+        <article><i class="ri-scales-2-line"></i><h3>Choose your quantity</h3><p>Ask about loose or packaged options based on the products available in store.</p></article>
+        <article><i class="ri-chat-smile-3-line"></i><h3>Helpful local service</h3><p>Contact the store for product questions, availability and current prices.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#"><span class="brand-mark"><i class="ri-shopping-basket-2-fill"></i></span><span class="brand-copy"><strong>Baba</strong><small>DEPARTMENTAL STORE</small></span></a>
+      <p>Your One-Stop Shop for Everyday Essentials.</p>
+      <span class="owner-line">Owned by <b>Ajay Kr. Pandey</b></span>
+    </div>
+    <div class="footer-links"><b>Explore</b><a href="#categories">Categories</a><a href="#products">Popular products</a><button id="footerContact">Contact store</button></div>
+    <div class="footer-contact"><b>Store information</b><p>Phone: <span>Update with owner's number</span></p><p>Address: <span>Update with store address</span></p><p>Hours: <span>Confirm with store owner</span></p></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Baba Departmental Store</span><span>Designed for convenient local shopping</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><span class="section-kicker">YOUR BASKET</span><h2>Shopping cart <span id="drawerCount">(0)</span></h2></div><button class="icon-button" data-close aria-label="Close cart"><i class="ri-close-line"></i></button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><i class="ri-shopping-basket-line"></i><h3>Your cart is empty</h3><p>Add a few everyday essentials to get started.</p></div>
+    <div class="cart-summary" id="cartSummary"><div><span>Subtotal</span><b id="cartSubtotal">₹0</b></div><small>Final prices and order arrangements should be confirmed with the store.</small><button class="btn btn-primary full-width" id="checkoutButton">Send order enquiry <i class="ri-arrow-right-line"></i></button></div>
+  </aside>
+
+  <section class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-head"><h2 id="modalTitle">Information</h2><button class="icon-button" data-close aria-label="Close"><i class="ri-close-line"></i></button></div>
+    <div class="modal-body" id="modalBody"></div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
